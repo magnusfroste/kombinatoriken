@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kombinatoriken – gör en glass av varje sort</title>
+<meta name="description" content="Hitta alla glassar som går att göra av smakerna och strutarna. Kombinatorik i matematik åk 4–6.">
+<meta name="skolappar:kotten" content="top-left">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-06">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--papper:#f7f2e6;--text:#2b2b2b;--accent:#c94f6d;--mork:#8e3350;--stjarna:#e8b53a;--fel:#c0392b;--kort:#fffdf7;}
+</style>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hud" id="hud">
+  <div class="hud-rad">
+    <span class="hud-niva" id="hudniva" aria-label="Nivå">Nivå 1</span>
+    <span class="hud-upg" id="hudupg" aria-label="Runda">1/5</span>
+    <span class="hud-stjarnor" id="hudstjarnor" aria-label="Stjärnor">0 ★</span>
+    <button class="hud-knapp" id="hjalpknapp" aria-label="Hjälp – säg uppgiften igen">?</button>
+    <button class="hud-knapp" id="ljudknapp" aria-label="Stäng av ljud">🔊</button>
+  </div>
+</header>
+
+<main id="spela" hidden>
+  <p class="fragrad" id="fragrad">Gör en glass av varje sort</p>
+
+  <section class="bricka" id="bricka" aria-label="Gjorda glassar"></section>
+
+  <section class="val" id="smakrad" aria-label="Smaker"></section>
+  <section class="val" id="strutrad" aria-label="Strutar"></section>
+  <section class="val" id="strosselrad" aria-label="Strössel" hidden></section>
+
+  <div class="knapprad">
+    <button class="klar" id="klarknapp">Klar</button>
+  </div>
+  <p class="fblad" id="fblad" hidden></p>
+</main>
+
+<div id="startskarm" class="skarm">
+  <div class="start-lada">
+    <div id="start-kott" class="start-kott"></div>
+    <h1>Kombinatoriken</h1>
+    <p class="underrubrik">Gör en glass av varje sort – hitta alla.</p>
+    <button class="play" aria-label="Börja spela">Börja</button>
+    <details class="vuxen">
+      <summary>För dig som är vuxen</summary>
+      <p>Barnet bygger alla glassar som går att göra av smakerna och strutarna: först tre smaker och två strutar (sex glassar), sedan fyra smaker (åtta), sist även strössel (tolv). Tryck på en smak och sedan på en strut – glassen läggs på brickan. Tryck på Klar när du tror att alla finns.</p>
+      <p><strong>Matematik åk 4–6, kombinatorik.</strong> Att systematiskt pröva alla par och veta när inget återstår är själva poängen – appen säger aldrig hur många glassar det finns.</p>
+      <p class="lgr22">Kursplan, matematik åk 4–6: ”Enkel kombinatorik i konkreta situationer.”</p>
+      <p>Röst: OmniVoice · CC BY-NC. Inga uppgifter sparas.</p>
+      <p class="version">Version 1 · uppdaterad 2026-12-06</p>
+    </details>
+  </div>
+</div>
+
+<div id="nivaklar" class="skarm" hidden>
+  <div class="slut-lada">
+    <div class="slut-kott" id="nivaklar-kott"></div>
+    <h2 id="nivaklar-titel">Nivå 1 klar!</h2>
+    <p class="stjarnor-stor" id="nivaklar-stjarnor">0 ★</p>
+    <button class="fortsatt">Fortsätt</button>
+  </div>
+</div>
+
+<div id="slutskarm" class="skarm" hidden>
+  <div class="slut-lada">
+    <div class="slut-kott" id="slut-kott"></div>
+    <h2>Alla glassar är gjorda!</h2>
+    <p class="stjarnor-stor" id="slut-stjarnor">0 ★ av 15</p>
+    <button class="replay" aria-label="Spela igen">↻ Spela igen</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>

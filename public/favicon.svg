@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Kombinatoriken">
+  <rect width="512" height="512" rx="112" fill="#c94f6d"/>
+  <path d="M176 236 L336 236 L256 430 Z" fill="#f0c987"/>
+  <path d="M198 264 L314 264 M214 308 L298 308 M230 352 L282 352" stroke="#d99f57" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="256" cy="176" r="96" fill="#f7e3b8"/>
+  <rect x="206" y="140" width="36" height="15" rx="7" fill="#5b6bb5" transform="rotate(-24 224 148)"/>
+  <rect x="268" y="128" width="36" height="15" rx="7" fill="#8fb46a" transform="rotate(18 286 136)"/>
+  <rect x="246" y="194" width="36" height="15" rx="7" fill="#e0566f" transform="rotate(-8 264 202)"/>
+</svg>
