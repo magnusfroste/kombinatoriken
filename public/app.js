@@ -132,6 +132,7 @@
     S.lage = "spela";
     els.fblad.hidden = true;
     els.fblad.textContent = "";
+    document.getElementById("nastarad").hidden = true;
     els.klarknapp.disabled = false;
     els.fragrad.textContent = "Gör en glass av varje sort";
     els.bricka.innerHTML = "";
@@ -243,7 +244,7 @@
       els.fblad.hidden = false;
       els.fblad.textContent = D.ALLA_TEXT + " Det finns " + forvantat.length + " glassar.";
       sag(D.ALLA_TEXT);
-      setTimeout(nasta, 1400);
+      visaNasta();
     } else {
       S.felKlar += 1;
       S.star = false;
@@ -252,6 +253,12 @@
       event("hint");
       sag(D.FEL_TEXT);
     }
+  }
+
+  /* Nästa: rösten får läsa klart tills eleven trycker. Ingen klocka går vidare. */
+  function visaNasta() {
+    document.getElementById("nastarad").hidden = false;
+    document.getElementById("nasta").scrollIntoView({ block: "nearest" });
   }
 
   function nasta() {
@@ -317,6 +324,11 @@
     document.getElementById("nivaklar-kott").innerHTML = kottSVG("glad");
     els.startskarm.querySelector(".play").addEventListener("click", starta);
     els.klarknapp.addEventListener("click", klar);
+    document.getElementById("nasta").addEventListener("click", function () {
+      if (S.lage !== "klar") return;
+      document.getElementById("nastarad").hidden = true;
+      nasta();
+    });
     els.slutskarm.querySelector(".replay").addEventListener("click", function () {
       els.slutskarm.hidden = true;
       starta();
